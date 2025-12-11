@@ -1,0 +1,4 @@
+employee_id,name,role,availability_start,availability_end,efficiency_score
+E1,Alice,Service,08:00,17:00,0.92
+E2,Bob,Service,09:00,18:00,0.85
+E3,Charlie,Service,07:00,15:00,0.78
